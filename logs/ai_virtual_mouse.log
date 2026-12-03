@@ -1,0 +1,120 @@
+2026-12-03 12:38:13 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 12:38:13 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 12:38:14 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 12:46:06 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 12:46:07 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 12:46:17 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 12:46:18 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 12:48:27 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 12:48:27 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 12:48:28 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 12:48:28 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 12:56:05 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 12:56:05 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 12:56:14 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 12:56:15 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 12:56:26 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 12:56:26 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 12:56:29 | INFO     | modules.camera_manager | CameraManager started on index=0 (1280x720 @ 30 FPS)
+2026-12-03 12:56:29 | INFO     | modules.hand_detector | HandDetector initialized (mode=VIDEO, max_hands=2, det_conf=0.65)
+2026-12-03 12:56:48 | INFO     | modules.hand_detector | HandDetector closed.
+2026-12-03 12:56:49 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 12:57:49 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 12:57:50 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 12:57:53 | INFO     | modules.camera_manager | CameraManager started on index=0 (1280x720 @ 30 FPS)
+2026-12-03 12:57:53 | INFO     | modules.hand_detector | HandDetector initialized (mode=VIDEO, max_hands=2, det_conf=0.65)
+2026-12-03 13:00:29 | INFO     | modules.hand_detector | HandDetector closed.
+2026-12-03 13:00:30 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 13:01:51 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:01:52 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:05:49 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:05:49 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:05:53 | INFO     | modules.camera_manager | CameraManager started on index=0 (1280x720 @ 30 FPS)
+2026-12-03 13:05:53 | INFO     | modules.hand_detector | HandDetector initialized (mode=VIDEO, max_hands=2, det_conf=0.65)
+2026-12-03 13:06:22 | INFO     | modules.hand_detector | HandDetector closed.
+2026-12-03 13:06:23 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 13:06:39 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:06:39 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:06:42 | INFO     | modules.camera_manager | CameraManager started on index=0 (1280x720 @ 30 FPS)
+2026-12-03 13:06:42 | INFO     | modules.hand_detector | HandDetector initialized (mode=VIDEO, max_hands=2, det_conf=0.65)
+2026-12-03 13:07:01 | INFO     | modules.hand_detector | HandDetector closed.
+2026-12-03 13:07:01 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 13:09:09 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:09:09 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:12:34 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:12:34 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:12:37 | INFO     | modules.camera_manager | CameraManager started on index=0 (1280x720 @ 30 FPS)
+2026-12-03 13:12:37 | INFO     | modules.hand_detector | HandDetector initialized (mode=VIDEO, max_hands=2, det_conf=0.65)
+2026-12-03 13:12:59 | INFO     | modules.hand_detector | HandDetector closed.
+2026-12-03 13:13:00 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 13:15:40 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:15:40 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:26:14 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:26:14 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:27:01 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:27:01 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:36:19 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:36:19 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:41:15 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:41:15 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:46:39 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:46:39 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:48:06 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:48:06 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:48:06 | INFO     | modules.gesture_state_machine | SafetyHotkeyMonitor started (stop=<ctrl>+<shift>+q, pause=<ctrl>+<shift>+p)
+2026-12-03 13:48:09 | INFO     | modules.camera_manager | CameraManager started on index=0 (1280x720 @ 30 FPS)
+2026-12-03 13:48:09 | INFO     | modules.hand_detector | HandDetector initialized (mode=VIDEO, max_hands=2, det_conf=0.65)
+2026-12-03 13:48:31 | INFO     | modules.hand_detector | HandDetector closed.
+2026-12-03 13:48:32 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 13:48:46 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:48:46 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:48:46 | INFO     | modules.gesture_state_machine | GestureStateMachine activated.
+2026-12-03 13:48:46 | INFO     | modules.gesture_state_machine | SafetyHotkeyMonitor started (stop=<ctrl>+<shift>+q, pause=<ctrl>+<shift>+p)
+2026-12-03 13:48:49 | INFO     | modules.camera_manager | CameraManager started on index=0 (1280x720 @ 30 FPS)
+2026-12-03 13:48:49 | INFO     | modules.hand_detector | HandDetector initialized (mode=VIDEO, max_hands=2, det_conf=0.65)
+2026-12-03 13:49:15 | INFO     | modules.hand_detector | HandDetector closed.
+2026-12-03 13:49:16 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 13:53:24 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:53:24 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:55:53 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:55:53 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 13:55:53 | INFO     | modules.hand_detector | HandDetector initialized (mode=VIDEO, max_hands=2, det_conf=0.65)
+2026-12-03 13:55:54 | INFO     | modules.hand_detector | HandDetector closed.
+2026-12-03 13:56:37 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 13:56:37 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 14:03:02 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 14:03:02 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 14:03:59 | WARNING  | modules.gesture_state_machine | EMERGENCY STOP: Dashboard Emergency Stop button
+2026-12-03 14:06:55 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 14:07:28 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 14:07:28 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 14:08:46 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 14:08:46 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 14:09:16 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 14:13:27 | INFO     | config | Saved configuration to C:\Users\Sufiya Arif Inamdar\OneDrive\Desktop\AI_Virtual_Mouse\config.json
+2026-12-03 14:13:27 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.7 | Deps ready: True | Screen: (1920, 1080)
+2026-12-03 14:13:35 | INFO     | modules.hand_detector | HandDetector initialized (mode=VIDEO, max_hands=2, det_conf=0.65)
+2026-12-03 14:13:36 | INFO     | modules.camera_manager | CameraManager started on index=0 (-1x-1 @ 30 FPS)
+2026-12-03 14:13:36 | INFO     | modules.gesture_state_machine | SafetyHotkeyMonitor started (stop=<ctrl>+<shift>+q, pause=<ctrl>+<shift>+p)
+2026-12-03 14:13:36 | INFO     | modules.gesture_state_machine | GestureStateMachine activated.
+2026-12-03 14:13:36 | WARNING  | modules.camera_manager | Camera index=0 failed 15 reads; attempting reconnect.
+2026-12-03 14:13:42 | INFO     | modules.camera_manager | Webcam reconnected at index=0.
+2026-12-03 14:13:42 | WARNING  | modules.camera_manager | Camera index=0 failed 15 reads; attempting reconnect.
+2026-12-03 14:13:48 | INFO     | modules.camera_manager | Webcam reconnected at index=0.
+2026-12-03 14:13:49 | WARNING  | modules.camera_manager | Camera index=0 failed 15 reads; attempting reconnect.
+2026-12-03 14:13:56 | INFO     | modules.camera_manager | Webcam reconnected at index=0.
+2026-12-03 14:13:56 | WARNING  | modules.camera_manager | Camera index=0 failed 15 reads; attempting reconnect.
+2026-12-03 14:14:04 | INFO     | modules.camera_manager | Webcam reconnected at index=0.
+2026-12-03 14:14:04 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 14:14:04 | INFO     | modules.hand_detector | HandDetector closed.
+2026-12-03 14:14:14 | INFO     | modules.hand_detector | HandDetector initialized (mode=VIDEO, max_hands=2, det_conf=0.65)
+2026-12-03 14:14:17 | INFO     | modules.camera_manager | CameraManager started on index=0 (1280x720 @ 30 FPS)
+2026-12-03 14:14:17 | INFO     | modules.gesture_state_machine | SafetyHotkeyMonitor started (stop=<ctrl>+<shift>+q, pause=<ctrl>+<shift>+p)
+2026-12-03 14:14:17 | INFO     | modules.gesture_state_machine | GestureStateMachine activated.
+2026-12-03 14:15:45 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 14:15:45 | INFO     | modules.hand_detector | HandDetector closed.
+2026-12-03 14:15:48 | INFO     | modules.camera_manager | CameraManager stopped.
+2026-12-03 21:04:56 | INFO     | config | Saved configuration to C:\Users\Sufiya inamdar\Downloads\AI_Virtual_Mouse\AI_Virtual_Mouse\config.json
+2026-12-03 21:04:56 | INFO     | ai_virtual_mouse | Bootstrap complete | Python 3.14.6 | Deps ready: True | Screen: (1920, 1200)
+2026-12-03 21:05:12 | ERROR    | interface.live_tracking | Failed to start VirtualMousePipeline: [WinError 5] Access is denied: 'C:\\Users\\Sufiya Arif Inamdar'
+2026-12-03 21:05:12 | INFO     | modules.camera_manager | CameraManager stopped.
